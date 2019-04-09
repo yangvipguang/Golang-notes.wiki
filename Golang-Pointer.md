@@ -1,4 +1,5 @@
-`package main
+`
+package main
 import "fmt"
 type Bird struct {
         Age  int
@@ -19,5 +20,4 @@ func main() {
         fmt.Printf("调用后原始的Bird:\t %+v, \t内存地址：%p, 指针的内存地址: %p\n", *parrot, parrot, &parrot)
 
         fmt.Println(b,a,&a)
-}         
-`
+} `
